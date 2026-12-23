@@ -1,0 +1,7 @@
+{
+  "name": "booking-slots",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test slots.test.ts" },
+  "engines": { "node": ">=24" }
+}
